@@ -5,3 +5,11 @@ If you want to build up your knowledge of classic data structures, we’ve provi
 * [MIT's open algorithms course](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/)
 * [Big O Notation](https://www.interviewcake.com/article/python/big-o-notation-time-and-space-complexity?course=dsa)
 * Book: The imposter's handbook
+
+```
+**Sample question:** Which data structure is well-suited to efficiently implement a priority queue?
+* hashmap
+* linked list
+* B-tree
+* heap
+```
