@@ -7,9 +7,9 @@ If you want to build up your knowledge of classic data structures, we’ve provi
 * Book: The imposter's handbook
 
 ```
-**Sample question:** Which data structure is well-suited to efficiently implement a priority queue?
-* hashmap
-* linked list
-* B-tree
-* heap
+Sample question: Which data structure is well-suited to efficiently implement a priority queue?
+   a) hashmap
+   b) linked list
+   c)  B-tree
+   d) heap
 ```
